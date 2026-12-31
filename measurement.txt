@@ -1,0 +1,7 @@
+Java: 25
+OS: Windows 11/amd64
+Verfahren; Versuche/Runde; Versuche/s; ms/Versuch; Treffer Nr.
+MD5; 200000; 6095219.519; 0.000164; 7
+SHA-256; 200000; 6445832.447; 0.000155; 7
+bcrypt cost 10; 12; 22.879; 43.708158; 7
+Argon2id m=19456 t=2 p=1; 12; 52.886; 18.908733; 7
